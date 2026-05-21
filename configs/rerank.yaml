@@ -1,0 +1,7 @@
+seed: 23
+episodes: 50
+chunk_len: 4
+num_candidates: 8
+candidate_sigma: 0.18
+max_steps: 64
+
